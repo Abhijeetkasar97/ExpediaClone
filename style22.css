@@ -424,7 +424,7 @@ nav{
 
 .kcard-content {
     position: relative;
-    flex: 0 0 calc(100% / 5);; 
+    flex: 0 0 calc(100% / 5); 
     text-align: center;
     box-sizing: border-box;
     padding: 10px;
@@ -505,16 +505,13 @@ nav{
 }
 .promo-text {
     position: absolute;
-    top: 20%;
-    left: 10%;
+    top: 25%;
+    left: 3%;
     background-color: #fff;
     padding: 20px;
     border-radius: 10px;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
     max-width: 300px;
-    position: absolute;
-    top: 25%;
-    left: 3%;
 }
 .promo-text h2, .promo-text p {
     margin: 0 0 10px 0;
@@ -633,7 +630,6 @@ nav{
         background: #007bff;
         color: #fff;
         text-align: center;
-        border-radius: 4px;
         text-decoration: none;
         font-size: 14px;
         border-radius: 20px;

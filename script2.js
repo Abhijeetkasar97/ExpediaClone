@@ -57,15 +57,21 @@ updateCarousel();
 
  //
  //
- function showTab(tabId, event) {
+function showTab(tabId, event) {
     const sections = document.querySelectorAll('.search-bar');
-    const tabs = document.querySelectorAll('.nav-links span');
+    const tabs = document.querySelectorAll('#tabs span');
 
     sections.forEach(section => section.classList.add('hidden'));
     tabs.forEach(tab => tab.classList.remove('active'));
 
-    document.getElementById(tabId).classList.remove('hidden');
-    event.target.classList.add('active');
+    const targetSection = document.getElementById(tabId);
+    if (targetSection) {
+        targetSection.classList.remove('hidden');
+    }
+
+    if (event && event.target) {
+        event.target.classList.add('active');
+    }
 }
 
 //  Abhi Carousel functionality
@@ -98,21 +104,29 @@ function aupdateCarousel() {
     carousel.style.transition = 'transform 0.75s ease-in-out'; // Smooth transition
 }
 
+window.addEventListener('resize', aupdateCarousel);
+
 const prevButtonTwo = document.querySelector('.prev-btn2');
 const nextButtonTwo = document.querySelector('.next-btn2');
 const cardGridTwo = document.querySelector('.card-grid2');
 
 let currentIndexTwo = 0;
-const cardsPerViewTwo = 4; // Number of cards to show at a time
-const cardWidthTwo = document.querySelector('.card2').offsetWidth + 10; // Include gap
 const totalCardsTwo = document.querySelectorAll('.card2').length;
 
+function getCardsPerViewTwo() {
+    return window.innerWidth <= 480 ? 1 : 4;
+}
+
 function updateCarouselTwo() {
+    const cardsPerViewTwo = getCardsPerViewTwo();
+    const cardWidthTwo = document.querySelector('.card2').offsetWidth + 20; // Include 20px gap
     const maxIndexTwo = Math.ceil(totalCardsTwo / cardsPerViewTwo) - 1;
     currentIndexTwo = Math.max(0, Math.min(currentIndexTwo, maxIndexTwo));
     const offsetTwo = -currentIndexTwo * cardsPerViewTwo * cardWidthTwo;
     cardGridTwo.style.transform = `translateX(${offsetTwo}px)`;
 }
+
+window.addEventListener('resize', updateCarouselTwo);
 
 prevButtonTwo.addEventListener('click', () => {
     currentIndexTwo -= 1;

@@ -21,7 +21,7 @@
          
           <li class="applink"><i class="fa-solid fa-download"></i>Get the app</li>
           <li>🌐 English</li>
-          <li><a href="https://apps.expediapartnercentral.com/en_US/list?utm_contentewd=pwa-header-btn&siteId=1&tpid=1&eapid=0&langId=1033&lasttouchMktgcode=direct">List your propperties </a> </li>
+          <li><a href="https://apps.expediapartnercentral.com/en_US/list?utm_contentewd=pwa-header-btn&siteId=1&tpid=1&eapid=0&langId=1033&lasttouchMktgcode=direct">List your properties</a></li>
           <li><a href="https://www.expedia.com/helpcenter/">Support</a></li>
           <li>Trips</li>
           <li><a href="sign.html">Sign in</a></li>
@@ -36,12 +36,12 @@
     <div class="search-container">
         <!-- Navigation Tabs -->
         <nav class="nav-links" id="tabs">
-            <span class="active" onclick="showTab('stays')">Stays</span>
-            <span onclick="showTab('flights')">Flights</span>
-            <span onclick="showTab('cars')">Cars</span>
-            <span onclick="showTab('packages')">Packages</span>
-            <span onclick="showTab('things-to-do')">Things to do</span>
-            <span onclick="showTab('cruises')">Cruises</span>
+            <span class="active" onclick="showTab('stays', event)">Stays</span>
+            <span onclick="showTab('flights', event)">Flights</span>
+            <span onclick="showTab('cars', event)">Cars</span>
+            <span onclick="showTab('packages', event)">Packages</span>
+            <span onclick="showTab('things-to-do', event)">Things to do</span>
+            <span onclick="showTab('cruises', event)">Cruises</span>
         </nav>
     <div>
         <hr>
@@ -75,7 +75,6 @@
             </div>
             <button class="search-btn">Search</button>
         </div>
-    </div>
         <!-- Flights Section -->
         <div class="search-bar hidden" id="flights">
             <div class="input-field">
@@ -153,6 +152,7 @@
             <button class="search-btn">Search Cruises</button>
         </div>
     </div>
+    </div>
     
     <!--Karthik-->
     <div id="kcontainer">
@@ -200,7 +200,7 @@
                    </div>
                    <div>
                         <h3>Stays in United States of America</h3>
-                       <p>Wed.JAn 1-Fri, Jan 3 2 travelers. 1 room</p>
+                       <p>Wed, Jan 1 - Fri, Jan 3 · 2 travelers · 1 room</p>
                    </div>
                </div>
            </div>
@@ -241,7 +241,7 @@
                    </div>
                    <div class="kcard-content">
                        <a href="https://www.expedia.com/Hotel-Search?destination=United%20States%20of%20America&regionId=201&latLong=37.090241%2C-95.712891&rooms=1&adults=2&startDate=2025-01-02&d1=2025-01-02&endDate=2025-01-04&d2=2025-01-04&lodging=HOUSE_BOAT&theme=&userIntent=&semdtl=&useRewards=false&sort=RECOMMENDED"><img src="https://forever.travel-assets.com/flex/flexmanager/images/2023/11/24/PARTNER_Houseboat_1_Denmark_01.jpg?impolicy=fcrop&h=590&w=448&q=mediumHigh" alt="House Boat"></a>
-                       <div class="ktext-overlay">House bot</div>
+                       <div class="ktext-overlay">House boat</div>
                    </div>
                    <div class="kcard-content">
                        <a href="https://www.expedia.com/Hotel-Search?destination=United%20States%20of%20America&regionId=201&latLong=37.090241%2C-95.712891&rooms=1&adults=2&startDate=2025-01-02&d1=2025-01-02&endDate=2025-01-04&d2=2025-01-04&amenities=SPA_ON_SITE&theme=&userIntent=&semdtl=&useRewards=false&sort=RECOMMENDED"><img src="https://forever.travel-assets.com/flex/flexmanager/images/2023/11/27/a63f5ab1-8592-4414-8a17-c2b3b2d29671.jpeg?impolicy=resizecrop&rw=896&rh=590&cw=448" alt="Spa"></a>
@@ -276,7 +276,7 @@
                        <div class="ktext-overlay">Condo</div>
                    </div>
                    <div class="kcard-content">
-                       <a href="https://www.expedia.com/Hotel-Search?destination=United+States+of+America&regionId=201&latLong=37.090241%2C-95.712891&rooms=1&adults=2&startDate=2025-01-02&d1=2025-01-02&endDate=2025-01-04&d2=2025-01-04&lodging=COTTAGE" alt="Condo"><img src="https://forever.travel-assets.com/flex/flexmanager/images/2023/11/24/PARTNER_Alltybrain_Farm_Cottages_.jpg?impolicy=fcrop&h=590&w=448&q=mediumHigh" alt=""></a>
+                       <a href="https://www.expedia.com/Hotel-Search?destination=United+States+of+America&regionId=201&latLong=37.090241%2C-95.712891&rooms=1&adults=2&startDate=2025-01-02&d1=2025-01-02&endDate=2025-01-04&d2=2025-01-04&lodging=COTTAGE"><img src="https://forever.travel-assets.com/flex/flexmanager/images/2023/11/24/PARTNER_Alltybrain_Farm_Cottages_.jpg?impolicy=fcrop&h=590&w=448&q=mediumHigh" alt="Cottage"></a>
                        <div class="ktext-overlay">Cottage</div>
                    </div>
                </div>
@@ -624,7 +624,7 @@
                 
         
   <div class="container">
-    <h1>Explore a world of travel with Expedia<h1>
+    <h1>Explore a world of travel with Expedia</h1>
     <div class="scrollable-section">
        
         <h2>Hotel deals on domestic destinations</h2>
@@ -704,7 +704,7 @@
 </div>
     </div>
         <div class="app-section">
-            <img src="https://a.travel-assets.com/mad-service/footer/bnaBanners/BEX_Footer.jpg" alt="xpedia app">
+            <img src="https://a.travel-assets.com/mad-service/footer/bnaBanners/BEX_Footer.jpg" alt="Expedia app">
             <div>
                 <h2>Go further with the Expedia app</h2>
                 <p>Save on select hotels and earn double points when you book on the app. Our app deals help you to save on trips so you can travel more and manage it all on the go.</p>
@@ -714,6 +714,8 @@
         </div>
     </div>
 
+      </div>
+      </div>
       </div>
       
       <footer>
@@ -732,7 +734,7 @@
               <ul>
                 <li><a href="https://www.expediagroup.com/home/default.aspx">About</a></li>
                 <li><a href="https://careers.expediagroup.com/">Jobs</a></li>
-                <li><a href="https://apps.expediapartnercentral.com/en_US/list?utm_medium=referral&utm_source=wwwexpediacom-en_US&utm_campaign=SEO.B.google.com&utm_contentewd=pwa-header-btn&siteId=1&tpid=1&  eapid=0&langId=1033&utm_term=SEO.B.google.com&lasttouchMktgcode=SEO.B.google.com">List your property</a></li>
+                <li><a href="https://apps.expediapartnercentral.com/en_US/list?utm_medium=referral&utm_source=wwwexpediacom-en_US&utm_campaign=SEO.B.google.com&utm_contentewd=pwa-header-btn&siteId=1&tpid=1&eapid=0&langId=1033&utm_term=SEO.B.google.com&lasttouchMktgcode=SEO.B.google.com">List your property</a></li>
                 <li><a href="https://partner.expediagroup.com/en-us">Partnerships</a></li>
                 <li><a href="https://www.expedia.com/newsroom/">Newsroom</a></li>
                 <li><a href="https://www.expediagroup.com/investors/investors-overview/default.aspx">Investor Relations</a></li>
@@ -792,6 +794,6 @@
       </footer>
 
 
+<script src="script2.js"></script>
 </body>
 </html>
-<script src="script2.js"></script>
